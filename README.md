@@ -1,7 +1,7 @@
 # Online-Examination-System
-# Reg No:
-# Name:
-# Date:
+## Reg No: 212225230196
+## Name: Navasri B
+## Date: 01/12/2026
 
 
 # AIM:
@@ -38,7 +38,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
-
+<img width="1902" height="1122" alt="Screenshot 2026-10-21 115353" src="https://github.com/user-attachments/assets/fad191c9-7977-41fa-81ee-604736ab0a9c" />
 
 
 
@@ -56,6 +56,8 @@ Better understand the general overview of the schematics of an application.
 Visually express any specific needs of a system and disseminate that information throughout the business.
 
 Create detailed charts that…
+
+
 
 
 
@@ -77,8 +79,7 @@ organization of the layered architecture within any UML classifier, such as a so
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
 
-
-
+<img width="1902" height="1122" alt="Screenshot 2026-11-04 135425" src="https://github.com/user-attachments/assets/6b280e8c-c7f6-46d9-bc52-b2786b041175" />
 
 
 
@@ -96,6 +97,7 @@ Demonstrate the logic of an algorithm.
 Describe the steps performed in a UML use case.
 
 
+<img width="1920" height="1140" alt="Screenshot 2026-10-27 193050" src="https://github.com/user-attachments/assets/118c756f-4dd7-4f68-8083-0e09283535a2" />
 
 
 
@@ -104,6 +106,9 @@ Describe the steps performed in a UML use case.
 A sequence diagram is a type of intera jon diagram because it describes how- and in what order a group of objects works together. These diagrams are used by software developers and business professionals to understand requirements for
 
 a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
+
+
+
 
 
 # BENEFITS OF SEQUENCE DIAGRAM
