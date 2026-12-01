@@ -58,6 +58,7 @@ Visually express any specific needs of a system and disseminate that information
 Create detailed charts that…
 
 
+<img width="1920" height="1140" alt="image" src="https://github.com/user-attachments/assets/57850e00-01c1-4bb2-9bbf-ec5dcdb2bb1d" />
 
 
 
@@ -67,6 +68,8 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+
+<img width="1920" height="1140" alt="Screenshot 2026-12-01 120222" src="https://github.com/user-attachments/assets/058559e2-115a-4d0a-a90d-e1fd5f6810d2" />
 
 
 
@@ -108,6 +111,7 @@ A sequence diagram is a type of intera jon diagram because it describes how- and
 a new system or to document an existing process. Sequence diagrams are sometimes known as event diagrams or event scenarios.
 
 
+<img width="1920" height="1140" alt="Screenshot 2026-12-01 121016" src="https://github.com/user-attachments/assets/2a188c95-758f-4e79-8f36-b52b6a78401f" />
 
 
 
